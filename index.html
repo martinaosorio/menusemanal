@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menú Semanal FODMAP — </title>
+
+  <style>
+    /* ──────────────────────────────────────────────
+       RESET
+       ────────────────────────────────────────────── */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      background: #FFFFFF;
+      width: 100%;
+      min-height: 100%;
+    }
+
+    /* ──────────────────────────────────────────────
+       CONTENEDOR DE LAS IMÁGENES
+       Apila las imágenes verticalmente y las centra
+       horizontalmente en la pantalla.
+       ────────────────────────────────────────────── */
+    .gallery {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;              /* separación entre imágenes */
+      padding: 24px 16px;     /* respiro lateral en mobile */
+      max-width: 800px;       /* ancho máximo en desktop */
+      margin: 0 auto;         /* centrado horizontal */
+    }
+
+    /* ──────────────────────────────────────────────
+       IMÁGENES
+       - 100% ancho en mobile
+       - máximo 800px en desktop
+       - proporción original respetada
+       ────────────────────────────────────────────── */
+    .gallery img {
+      display: block;
+      width: 100%;
+      max-width: 800px;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==========================================================
+       GALERÍA DE IMÁGENES
+       Para AGREGAR más imágenes en el futuro, copiá una línea
+       <img ...> y cambiá el nombre del archivo.
+       Las imágenes deben estar en la MISMA CARPETA que este
+       archivo index.html.
+       ========================================================== -->
+  <div class="gallery">
+
+    <!-- ---- IMAGEN 1 ---- -->
+    <img src="flyer1.jpg" alt="Flyer 1" />
+
+    <!-- ---- IMAGEN 2 ---- -->
+    <img src="flyer.jpg" alt="Flyer 2" />
+
+    <!--
+      ¿Querés agregar otro flyer? Copiá el bloque de abajo
+      y cambiá el nombre del archivo:
+
+      <img src="flyer3.jpg" alt="Flyer 3" />
+    -->
+
+  </div>
+
+</body>
+</html>
